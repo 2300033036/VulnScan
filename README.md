@@ -34,3 +34,4 @@ Consent checkbox required; private/loopback/metadata IPs blocked unless `SCANNER
 ## Notes
 ASVS requirement IDs follow v4.0.3; verify against your edition. Results are heuristic — confirm findings manually.
 "# VulnScan" 
+"# VulnScan" 
