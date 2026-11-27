@@ -1,0 +1,1 @@
+powershell -NoProfile -Command "Test-NetConnection smtp.gmail.com -Port 587"
